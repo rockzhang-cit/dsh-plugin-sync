@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Plugin Sync">
+  <title>Plugin Sync</title>
+  <defs>
+    <style>
+      .bg { fill: #eef2ff; }
+      .ink { fill: none; stroke: #3b5bdb; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .arrow { fill: #3b5bdb; }
+      .accent { fill: none; stroke: #f08c00; stroke-width: 3; stroke-linecap: round; }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #1c2333; }
+        .ink { stroke: #8ea2ff; }
+        .arrow { fill: #8ea2ff; }
+        .accent { stroke: #ffb84d; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" x="2" y="2" width="60" height="60" rx="14"/>
+  <!-- left column: desktop -->
+  <rect class="ink" x="11" y="19" width="16" height="11" rx="2"/>
+  <path class="ink" d="M14 33h10"/>
+  <path class="accent" d="M13 13h12"/>
+  <!-- right column: web -->
+  <circle class="ink" cx="45" cy="24" r="7.5"/>
+  <path class="ink" d="M41.5 20.5a7.5 7.5 0 0 0 7 7M48.5 27.5a7.5 7.5 0 0 0-7-7"/>
+  <path class="accent" d="M40 14h10"/>
+  <!-- the two-way exchange -->
+  <path class="ink" d="M20 45h22"/>
+  <path class="ink" d="M38 41l4.5 4-4.5 4"/>
+  <path class="ink" d="M44 52H22"/>
+  <path class="ink" d="M26 48l-4.5 4 4.5 4"/>
+</svg>

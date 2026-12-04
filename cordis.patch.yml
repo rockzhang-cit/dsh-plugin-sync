@@ -1,0 +1,29 @@
+# dsh-plugin-sync bundle patch
+#
+# The `dsh.bundle.patch` layer this package declares: one insert row that mounts
+# the plugin in whichever profile installs it. The profile's own
+# `cordis.patch.yml` is never edited — installing this bundle appends
+# `dsh-plugin-sync` to `dsh.profile.bundles`, and the loader merges this file
+# on the next boot.
+#
+# The row carries no config, so the plugin runs with its schema defaults: a
+# desktop → web push sync every ten minutes and on every profile change. Point
+# it at another profile pair, or change direction, from the profile's
+# `cordis.patch.yml`:
+#
+#   - id: plugin-sync
+#     config:
+#       mode: merge
+#       targetProfile: web
+#       intervalMinutes: 5
+#
+# A patch row that matches `id` replaces that row's whole config, so repeat every
+# field you want to keep.
+#
+# Double-mount guard: if a profile already carries a hand-written
+# `- insert: { id: plugin-sync, ... }` row (the manual mount channel), this row
+# backs off so the loader does not see two rows with the same id.
+- insert:
+    - id: plugin-sync
+      name: 'dsh-plugin-sync'
+      disabled: !!js "[...ctx.loader.entries()].some((e) => e.options.name === 'dsh-plugin-sync' && e.options.id !== 'plugin-sync')"

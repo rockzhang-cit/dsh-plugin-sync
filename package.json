@@ -1,0 +1,47 @@
+{
+  "name": "dsh-plugin-sync",
+  "version": "0.1.0",
+  "description": "Keep the plugins of two DeepSeek Harness profiles (by default desktop and web) in step: watches both profile manifests and reconciles added, upgraded, and deselected plugins through the running host's plugin manager.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "bin",
+    "locale",
+    "detail",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "plan": "node bin/cli.mjs plan",
+    "status": "node bin/cli.mjs status"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "profile",
+    "plugin-manager",
+    "sync"
+  ],
+  "license": "MIT"
+}

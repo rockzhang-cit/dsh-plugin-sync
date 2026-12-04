@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin Sync",
+    "description": "Keeps the desktop and web profiles on the same plugins: watches both profiles and installs, upgrades, or deselects whatever the other side is missing.",
+    "detail": "detail/DETAIL.md"
+  }
+}

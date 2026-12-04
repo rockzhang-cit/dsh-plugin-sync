@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "插件同步",
+    "description": "让 desktop 与 web 两个配置档的插件保持一致：监听两个配置档，把对侧缺少的插件安装、升级或重新启用。",
+    "detail": "detail/DETAIL.zh.md"
+  }
+}

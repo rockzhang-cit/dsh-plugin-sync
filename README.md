@@ -69,14 +69,14 @@ install in the Desktop app, and the web profile should catch up.
 The plugin is a bundle: installing it means adding it to a profile's bundle
 list, which DSH does for you.
 
-From this checkout (development):
+From a checkout (development):
 
 ```
-dsh plugin --profile desktop add file:
+dsh plugin --profile desktop add file:<path to your checkout>
 ```
 
 or, inside DSH, use the plugin manager with the absolute directory path. A local
-directory install links the checkout, so edits here are picked up by a reload
+directory install links the checkout, so edits there are picked up by a reload
 rather than a reinstall.
 
 Then **install it in both profiles that should sync**. The plugin runs in the

@@ -3,3 +3,4 @@ node_modules/
 .verify/
 .DS_Store
 Thumbs.db
+*.tgz
